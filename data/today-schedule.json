@@ -1,36 +1,36 @@
 [
   {
     "type": "material",
-    "id": 962,
-    "text": "🗓️ 11月・秋の素材\n\n「紅葉」の季節にぴったりな素材を紹介します。\n\n【ランニングをする男性のイラスト】\n健康管理アプリやウェアラブル端末の紹介記事に効果的。運動習慣の重要性を伝えるコンテンツで、シンプルで分かりやすいビジュアルが説得力を強化します。に使えます。\n\n→ https://sozaino.com/download?id=962\n\n#ランニング #運動 #フィットネス #フリー素材 #ソザイノ",
-    "imageUrl": "https://sozaino.com/webp/character_340.webp",
+    "id": 966,
+    "text": "📸 素材紹介\n\n食事をする男性のイラスト\n💡 使用例：「忙しい朝もしっかり食べよう。朝食で一日のパフォーマンスが変わる」\n\n丼ぶりや定食を食べる男性を描いたキャラクターイラスト。背景透過なので、ブログ記事やWebページのどの背景色にも馴染みやすい。日常的で親しみやすい雰囲気が特徴で、食事・グルメ・栄養・健康などのコンテンツに活用できます。\n\n無料でDLできます\n→ https://sozaino.com/download?id=966\n\n#食事 #男性 #イラスト #素材配布",
+    "imageUrl": "https://sozaino.com/webp/character_344.webp",
     "schedule": {
-      "jstHour": 8,
+      "jstHour": 9,
       "jstMinute": 0,
-      "utcHour": 23,
+      "utcHour": 0,
       "utcMinute": 0,
-      "cron": "0 23 * * *",
-      "label": "08:00 JST"
+      "cron": "0 0 * * *",
+      "label": "09:00 JST"
     }
   },
   {
     "type": "material",
-    "id": 164,
-    "text": "✨ 【無料素材】青空の下で干された洗濯物のある風景\n\n▸ 生活アドバイス・家事効率化ブログ\n▸ 季節の変わり目特集・春夏ライフスタイル\n\n澄んだ青空を背景に、白や淡色の洗濯物がはためく日中の風景。明るく爽やかな配色で、清潔感や日常の穏やかさを表現。ブログの季節感やライフスタイル記事に適した自然光が活かされた構図。\n\nWebP形式 / 商用利用可\n→ https://sozaino.com/download?id=164\n\n#フリー素材 #ソザイノ #青空 #晴天 #自然",
-    "imageUrl": "https://sozaino.com/webp/home_018.webp",
+    "id": 228,
+    "text": "🗓️ 12月・冬の素材\n\n「師走」の季節にぴったりな素材を紹介します。\n\n【木製テーブルに置かれた全粒粉パン】\n朝食・モーニング記事に使えます。\n\n→ https://sozaino.com/download?id=228\n\n#パン #朝食 #ベーカリー #フリー素材 #ソザイノ",
+    "imageUrl": "https://sozaino.com/webp/food_082.webp",
     "schedule": {
-      "jstHour": 13,
+      "jstHour": 12,
       "jstMinute": 0,
-      "utcHour": 4,
+      "utcHour": 3,
       "utcMinute": 0,
-      "cron": "0 4 * * *",
-      "label": "13:00 JST"
+      "cron": "0 3 * * *",
+      "label": "12:00 JST"
     }
   },
   {
     "type": "column",
-    "id": "col-005",
-    "text": "📝 秋も深まる11月に合わせて\n\nブログ用フリー素材の選び方。失敗しないための5つの確認ポイント\n\nブログのアイキャッチや挿入画像に使うフリー素材を選ぶときの5つの確認ポイントを解説。商用利用・画質・ファイル形式・ライセンスの読み方まで、初心者でも迷わない選び方をまとめます。\n\n詳しくはこちら\n→ https://sozaino.com/column/free-material-selection-guide.html\n\n#デザイン #素材活用 #ソザイノ",
+    "id": "col-001",
+    "text": "💡 デザインのヒント\n\nAI生成素材のブログ活用術。選び方・使い方・注意点をまとめて解説\n\nAI生成画像をブログやSNSで活用するための実践的な使い方を解説。素材の選び方、アイキャッチへの組み込み方、利用時の注意点まで、ブログ運営者目線でまとめます。\n\n→ https://sozaino.com/column/ai-material-howto.html",
     "imageUrl": null,
     "schedule": {
       "jstHour": 19,
@@ -43,16 +43,16 @@
   },
   {
     "type": "material",
-    "id": 290,
-    "text": "✨ 【無料素材】レーズンベーグルの美しい盛り付け写真\n\n▸ ベーカリーブログ・カフェ紹介\n▸ パンレシピ動画\n\nレーズンが点在する焼きたてのベーグルを、照明の当たった状態で撮影。濃い焦げ茶色の表面にレーズンの黒が引き立ち、朝食やベーカリーのブログに適した温かみのある色合いです。\n\nWebP形式 / 商用利用可\n→ https://sozaino.com/download?id=290\n\n#フリー素材 #ソザイノ #ベーグル #パン #レーズン",
-    "imageUrl": "https://sozaino.com/webp/food_150.webp",
+    "id": 165,
+    "text": "✨ 【無料素材】洗濯機の内部構造：ドラム式の洗浄メカニズム\n\n▸ 家電製品の選び方・比較記事\n▸ 洗濯機のお手入れ・メンテナンス方法\n\nドラム式洗濯機の内部機構を断面図で表現。回転するドラムと水流の仕組みが技術的に可視化されており、家電製品の動作原理を学ぶ記事やマニュアルに適した資料。グレーと白の工業的配色で専門性を演出。\n\nWebP形式 / 商用利用可\n→ https://sozaino.com/download?id=165\n\n#フリー素材 #ソザイノ #家電 #汚れ",
+    "imageUrl": "https://sozaino.com/webp/home_019.webp",
     "schedule": {
-      "jstHour": 22,
+      "jstHour": 20,
       "jstMinute": 0,
-      "utcHour": 13,
+      "utcHour": 11,
       "utcMinute": 0,
-      "cron": "0 13 * * *",
-      "label": "22:00 JST"
+      "cron": "0 11 * * *",
+      "label": "20:00 JST"
     }
   }
 ]
