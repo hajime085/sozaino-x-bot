@@ -1,23 +1,23 @@
 [
   {
     "type": "material",
-    "id": 966,
-    "text": "📸 素材紹介\n\n食事をする男性のイラスト\n💡 使用例：「忙しい朝もしっかり食べよう。朝食で一日のパフォーマンスが変わる」\n\n丼ぶりや定食を食べる男性を描いたキャラクターイラスト。背景透過なので、ブログ記事やWebページのどの背景色にも馴染みやすい。日常的で親しみやすい雰囲気が特徴で、食事・グルメ・栄養・健康などのコンテンツに活用できます。\n\n無料でDLできます\n→ https://sozaino.com/download?id=966\n\n#食事 #男性 #イラスト #素材配布",
-    "imageUrl": "https://sozaino.com/webp/character_344.webp",
+    "id": 432,
+    "text": "✨ 【無料素材】スキンケア商品の美しいフラットレイ構成\n\n▸ 美容ブログやスキンケア製品レビュー記事のアイキャッチに最適。清潔感のある白基調とミニマルなデザインで、高級感を演出し、読者の信頼感を高められます。\n▸ コスメ関連のYouTube動画サムネイルやInstagramの投稿画像として活用可能。シンプルで洗練された構図が、ターゲット層の女性視聴者の目を引きます。\n\nスキンケア製品を上から撮影したフラットレイ構成。化粧水ボトルやクリーム容器、美容液が白または淡色の背景に配置され、影で奥行きを表現。ミニマルで整理された雰囲気が、商品の清潔感と高級感を演出します。\n\nWebP形式 / 商用利用可\n→ https://sozaino.com/download?id=432\n\n#フリー素材 #ソザイノ #スキンケア #コスメ #美容",
+    "imageUrl": "https://sozaino.com/webp/beauty_009.webp",
     "schedule": {
-      "jstHour": 9,
+      "jstHour": 10,
       "jstMinute": 0,
-      "utcHour": 0,
+      "utcHour": 1,
       "utcMinute": 0,
-      "cron": "0 0 * * *",
-      "label": "09:00 JST"
+      "cron": "0 1 * * *",
+      "label": "10:00 JST"
     }
   },
   {
     "type": "material",
-    "id": 228,
-    "text": "🗓️ 12月・冬の素材\n\n「師走」の季節にぴったりな素材を紹介します。\n\n【木製テーブルに置かれた全粒粉パン】\n朝食・モーニング記事に使えます。\n\n→ https://sozaino.com/download?id=228\n\n#パン #朝食 #ベーカリー #フリー素材 #ソザイノ",
-    "imageUrl": "https://sozaino.com/webp/food_082.webp",
+    "id": 554,
+    "text": "🗓️ 12月・冬の素材\n\n「師走」の季節にぴったりな素材を紹介します。\n\n【ノートとペンと電卓で作業するデスク環境】\n家計管理や予算管理に関するブログ記事のアイキャッチに最適。電卓とノートの組み合わせが、読者に信頼感と実践的なノウハウを提供することを視覚的に伝えられます。に使えます。\n\n→ https://sozaino.com/download?id=554\n\n#ビジネス #デスク #仕事 #フリー素材 #ソザイノ",
+    "imageUrl": "https://sozaino.com/webp/blog_154.webp",
     "schedule": {
       "jstHour": 12,
       "jstMinute": 0,
@@ -29,23 +29,23 @@
   },
   {
     "type": "column",
-    "id": "col-001",
-    "text": "💡 デザインのヒント\n\nAI生成素材のブログ活用術。選び方・使い方・注意点をまとめて解説\n\nAI生成画像をブログやSNSで活用するための実践的な使い方を解説。素材の選び方、アイキャッチへの組み込み方、利用時の注意点まで、ブログ運営者目線でまとめます。\n\n→ https://sozaino.com/column/ai-material-howto.html",
+    "id": "col-006",
+    "text": "💡 デザインのヒント\n\nブログのアイキャッチ画像サイズ、正解はこれ。用途別の推奨サイズと選び方\n\nWordPress・はてなブログ・noteなど主要プラットフォーム別の推奨サイズを整理。SNSシェア時に画像が切れないためのポイントも解説します。\n\n→ https://sozaino.com/column/eyecatch-size-guide.html",
     "imageUrl": null,
     "schedule": {
-      "jstHour": 19,
+      "jstHour": 17,
       "jstMinute": 0,
-      "utcHour": 10,
+      "utcHour": 8,
       "utcMinute": 0,
-      "cron": "0 10 * * *",
-      "label": "19:00 JST"
+      "cron": "0 8 * * *",
+      "label": "17:00 JST"
     }
   },
   {
     "type": "material",
-    "id": 165,
-    "text": "✨ 【無料素材】洗濯機の内部構造：ドラム式の洗浄メカニズム\n\n▸ 家電製品の選び方・比較記事\n▸ 洗濯機のお手入れ・メンテナンス方法\n\nドラム式洗濯機の内部機構を断面図で表現。回転するドラムと水流の仕組みが技術的に可視化されており、家電製品の動作原理を学ぶ記事やマニュアルに適した資料。グレーと白の工業的配色で専門性を演出。\n\nWebP形式 / 商用利用可\n→ https://sozaino.com/download?id=165\n\n#フリー素材 #ソザイノ #家電 #汚れ",
-    "imageUrl": "https://sozaino.com/webp/home_019.webp",
+    "id": 498,
+    "text": "🎨 クリスマス・年末の季節\n\n【清潔なバスルーム設備のビフォーアフター】\n汚れた状態から清潔に整備された浴室への変化を視覚的に比較できるビフォーアフター形式。白を基調とした清潔感のある仕上がりと、実際の改善プロセスが分かる対比で、浴室リフォームやクリーニングサービスの施工例として説得力を持たせることができます。\n📌 住宅リフォームやバスルーム改築の記事。ビフォーアフターの比較画像として、リフォームの効果を視覚的に伝え、読者の興味を引き出すことができます。に最適\n\n✅ 無料・商用OK・WebP形式\n→ https://sozaino.com/download?id=498\n\n#バスルーム #清掃 #インテリア #フリー素材 #ソザイノ",
+    "imageUrl": "https://sozaino.com/webp/home_084.webp",
     "schedule": {
       "jstHour": 20,
       "jstMinute": 0,
