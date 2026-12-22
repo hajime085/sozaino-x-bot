@@ -1,58 +1,58 @@
 [
   {
     "type": "material",
-    "id": 957,
-    "text": "🎨 クリスマス・年末の季節\n\n【ひらめき・アイデアを得た男性のイラスト】\n閃きの瞬間を捉えた男性キャラクターで、頭上の電球モチーフが創意や問題解決を視覚化しています。明るく前向きな雰囲気を醸し出し、ビジネス資料や教育コンテンツでのアイデア発想場面に適合。背景透過により既存デザインへの組み込みが容易です。\n📌 ビジネスやマーケティングの解説記事のアイキャッチ。成功の秘訣やノウハウ系コンテンツで、読者の期待感を高め、クリック率向上が期待できます。に最適\n\n✅ 無料・商用OK・WebP形式\n→ https://sozaino.com/download?id=957\n\n#ひらめき #アイデア #電球 #フリー素材 #ソザイノ",
-    "imageUrl": "https://sozaino.com/webp/character_332.webp",
+    "id": 235,
+    "text": "📸 素材紹介\n\n木製まな板の上に並んだ焼きたてのスライスパン\n💡 使用例：「ホームベーカリーで作る極上の食パン」\n\n焼きたてのスライスパンが木製まな板の上に整然と並ぶ。温かみのある茶色と白のコントラスト、天然木の質感がナチュラルで素朴な雰囲気を演出。朝食シーンやベーカリー関連のコンテンツに適した、親しみやすい食卓風景。\n\n無料でDLできます\n→ https://sozaino.com/download?id=235\n\n#パン #焼きたて #朝食 #素材配布",
+    "imageUrl": "https://sozaino.com/webp/food_089.webp",
     "schedule": {
-      "jstHour": 9,
+      "jstHour": 10,
       "jstMinute": 0,
-      "utcHour": 0,
+      "utcHour": 1,
       "utcMinute": 0,
-      "cron": "0 0 * * *",
-      "label": "09:00 JST"
+      "cron": "0 1 * * *",
+      "label": "10:00 JST"
     }
   },
   {
     "type": "material",
-    "id": 126,
-    "text": "🎨 師走のあわただしい季節\n\n【モダンで快適なホームオフィスデスク環境】\nミニマルな配色で統一された執務スペース。白やグレーを基調に、木目の温かみが加わることで、落ち着きと集中力を兼ね備えた空間を実現。ノートパソコンやデスクライト、観葉植物など機能的な配置が、プロフェッショナルながら居心地の良い雰囲気を演出しています。\n📌 生産性を上げるワークスペース構築に最適\n\n✅ 無料・商用OK・WebP形式\n→ https://sozaino.com/download?id=126\n\n#デスク環境 #ワークスペース #フリー素材 #ソザイノ",
-    "imageUrl": "https://sozaino.com/webp/home_005.webp",
+    "id": 530,
+    "text": "🗓️ 12月・冬の素材\n\n「クリスマス」の季節にぴったりな素材を紹介します。\n\n【爽やかなブルーのマットレストッパー】\n健康・ウェルネス関連のメディア記事に最適。睡眠の質を向上させるアイテムの紹介記事のトップ画像として、製品の快適性を視覚的に訴求できます。に使えます。\n\n→ https://sozaino.com/download?id=530\n\n#寝具 #インテリア #快眠 #フリー素材 #ソザイノ",
+    "imageUrl": "https://sozaino.com/webp/home_094.webp",
     "schedule": {
-      "jstHour": 12,
+      "jstHour": 13,
       "jstMinute": 0,
-      "utcHour": 3,
+      "utcHour": 4,
       "utcMinute": 0,
-      "cron": "0 3 * * *",
-      "label": "12:00 JST"
+      "cron": "0 4 * * *",
+      "label": "13:00 JST"
     }
   },
   {
     "type": "column",
-    "id": "col-005",
-    "text": "📖 ソザイノ コラム\n\nブログ用フリー素材の選び方。失敗しないための5つの確認ポイント\n\nブログのアイキャッチや挿入画像に使うフリー素材を選ぶときの5つの確認ポイントを解説。商用利用・画質・ファイル形式・ライセンスの読み方まで、初心者でも迷わない選び方をまとめます。\n\nブログ・動画制作に役立つ情報を発信中\n→ https://sozaino.com/column/free-material-selection-guide.html\n\n#フリー素材 #ブログ運営",
+    "id": "col-007",
+    "text": "💡 デザインのヒント\n\nAI生成画像の著作権は大丈夫？ブログで使う前に知っておきたい現在地（2026年5月時点）\n\nAI生成画像の著作権で気をつけるべきポイントを、文化庁の見解をベースに「学習段階」「利用段階」の2フェーズで整理します。\n\n→ https://sozaino.com/column/ai-image-copyright.html",
     "imageUrl": null,
     "schedule": {
-      "jstHour": 17,
+      "jstHour": 19,
       "jstMinute": 0,
-      "utcHour": 8,
+      "utcHour": 10,
       "utcMinute": 0,
-      "cron": "0 8 * * *",
-      "label": "17:00 JST"
+      "cron": "0 10 * * *",
+      "label": "19:00 JST"
     }
   },
   {
     "type": "material",
-    "id": 119,
-    "text": "🗓️ 12月・冬の素材\n\n「師走」の季節にぴったりな素材を紹介します。\n\n【段ボール箱に詰められたペットボトルの水02】\nウォーターサーバー・飲料水配達サービスの解説に使えます。\n\n→ https://sozaino.com/download?id=119\n\n#ペットボトル #段ボール箱 #水 #フリー素材 #ソザイノ",
-    "imageUrl": "https://sozaino.com/webp/food_007.webp",
+    "id": 200,
+    "text": "🗓️ 12月・冬の素材\n\n「クリスマス」の季節にぴったりな素材を紹介します。\n\n【手作りの小さなレーズン入り焼きパン】\nお菓子・レシピブログに使えます。\n\n→ https://sozaino.com/download?id=200\n\n#パン #手作り #焼き菓子 #フリー素材 #ソザイノ",
+    "imageUrl": "https://sozaino.com/webp/food_048.webp",
     "schedule": {
-      "jstHour": 21,
+      "jstHour": 22,
       "jstMinute": 0,
-      "utcHour": 12,
+      "utcHour": 13,
       "utcMinute": 0,
-      "cron": "0 12 * * *",
-      "label": "21:00 JST"
+      "cron": "0 13 * * *",
+      "label": "22:00 JST"
     }
   }
 ]
