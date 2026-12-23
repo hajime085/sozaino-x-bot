@@ -1,36 +1,36 @@
 [
   {
     "type": "material",
-    "id": 235,
-    "text": "📸 素材紹介\n\n木製まな板の上に並んだ焼きたてのスライスパン\n💡 使用例：「ホームベーカリーで作る極上の食パン」\n\n焼きたてのスライスパンが木製まな板の上に整然と並ぶ。温かみのある茶色と白のコントラスト、天然木の質感がナチュラルで素朴な雰囲気を演出。朝食シーンやベーカリー関連のコンテンツに適した、親しみやすい食卓風景。\n\n無料でDLできます\n→ https://sozaino.com/download?id=235\n\n#パン #焼きたて #朝食 #素材配布",
-    "imageUrl": "https://sozaino.com/webp/food_089.webp",
+    "id": 143,
+    "text": "✨ 【無料素材】カラフルな付箋とノートで整理する執筆作業風景\n\n▸ ブログ運営・執筆のコツ\n▸ 生産性向上・作業効率化\n\n複数の色使いをした付箋とノート、筆記用具が机上に配置された執筆風景。カジュアルながら創造的な作業環境を演出。ブログ記事作成やコンテンツ企画の打ち合わせシーン、創意工夫が求められる業務のビジュアルに適している。\n\nWebP形式 / 商用利用可\n→ https://sozaino.com/download?id=143\n\n#フリー素材 #ソザイノ #デスク環境",
+    "imageUrl": "https://sozaino.com/webp/blog_015.webp",
     "schedule": {
-      "jstHour": 10,
+      "jstHour": 9,
       "jstMinute": 0,
-      "utcHour": 1,
+      "utcHour": 0,
       "utcMinute": 0,
-      "cron": "0 1 * * *",
-      "label": "10:00 JST"
+      "cron": "0 0 * * *",
+      "label": "09:00 JST"
     }
   },
   {
     "type": "material",
-    "id": 530,
-    "text": "🗓️ 12月・冬の素材\n\n「クリスマス」の季節にぴったりな素材を紹介します。\n\n【爽やかなブルーのマットレストッパー】\n健康・ウェルネス関連のメディア記事に最適。睡眠の質を向上させるアイテムの紹介記事のトップ画像として、製品の快適性を視覚的に訴求できます。に使えます。\n\n→ https://sozaino.com/download?id=530\n\n#寝具 #インテリア #快眠 #フリー素材 #ソザイノ",
-    "imageUrl": "https://sozaino.com/webp/home_094.webp",
+    "id": 88,
+    "text": "🎨 クリスマス・年末の季節\n\n【ビジネスウーマンがアイディアが閃いた瞬間】\nビジネスシーンで思いがけず解決策を見つけた瞬間を表現しています。明るい表情と開放的なポーズが、前向きなエネルギーを放出。背景透過なので、ブログやスライド資料の色合いに合わせて配置でき、成功や達成感を演出する場面に適しています。\n📌 ビジネス記事・講座・教育コンテンツに最適\n\n✅ 無料・商用OK・WebP形式\n→ https://sozaino.com/download?id=88\n\n#女性 #笑顔 #発見 #フリー素材 #ソザイノ",
+    "imageUrl": "https://sozaino.com/webp/person_060.webp",
     "schedule": {
-      "jstHour": 13,
+      "jstHour": 12,
       "jstMinute": 0,
-      "utcHour": 4,
+      "utcHour": 3,
       "utcMinute": 0,
-      "cron": "0 4 * * *",
-      "label": "13:00 JST"
+      "cron": "0 3 * * *",
+      "label": "12:00 JST"
     }
   },
   {
     "type": "column",
-    "id": "col-007",
-    "text": "💡 デザインのヒント\n\nAI生成画像の著作権は大丈夫？ブログで使う前に知っておきたい現在地（2026年5月時点）\n\nAI生成画像の著作権で気をつけるべきポイントを、文化庁の見解をベースに「学習段階」「利用段階」の2フェーズで整理します。\n\n→ https://sozaino.com/column/ai-image-copyright.html",
+    "id": "col-008",
+    "text": "💡 デザインのヒント\n\nWebP形式とは？PNG・JPEGとの違いと、ブログで使う5つのメリット\n\nWebPの特徴、PNG・JPEGとの違い、ブログ運営者が知っておきたい導入メリットと注意点を実例ベースで解説します。\n\n→ https://sozaino.com/column/webp-guide.html",
     "imageUrl": null,
     "schedule": {
       "jstHour": 19,
@@ -43,16 +43,16 @@
   },
   {
     "type": "material",
-    "id": 200,
-    "text": "🗓️ 12月・冬の素材\n\n「クリスマス」の季節にぴったりな素材を紹介します。\n\n【手作りの小さなレーズン入り焼きパン】\nお菓子・レシピブログに使えます。\n\n→ https://sozaino.com/download?id=200\n\n#パン #手作り #焼き菓子 #フリー素材 #ソザイノ",
-    "imageUrl": "https://sozaino.com/webp/food_048.webp",
+    "id": 495,
+    "text": "🗓️ 12月・冬の素材\n\n「大晦日」の季節にぴったりな素材を紹介します。\n\n【デスク上の小型扇風機とアロマスプレー】\n夏のデスク環境改善ブログ。小型扇風機とアロマスプレーの組み合わせで、快適で香りよいワークスペース作りの記事に最適。実践的で読者の参考になります。に使えます。\n\n→ https://sozaino.com/download?id=495\n\n#生活雑貨 #オフィス #ミニマリスト #フリー素材 #ソザイノ",
+    "imageUrl": "https://sozaino.com/webp/home_114.webp",
     "schedule": {
-      "jstHour": 22,
+      "jstHour": 21,
       "jstMinute": 0,
-      "utcHour": 13,
+      "utcHour": 12,
       "utcMinute": 0,
-      "cron": "0 13 * * *",
-      "label": "22:00 JST"
+      "cron": "0 12 * * *",
+      "label": "21:00 JST"
     }
   }
 ]
